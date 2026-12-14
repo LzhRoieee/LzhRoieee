@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Cascadia+Code&weight=700&size=17&color=2F81F7&center=true&pause=100000&lines=Hi,+I'm+Lzh.+AI+Full-Stack+Engineer" alt="Hi"/>
   <p>
     <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="28px" height="28px"/>
-    <strong>I'm currently focused on backend engineering and AI applications.</strong>
+    <strong>I'm currently focused on backend engineering, AI agents, and AI applications.</strong>
   </p>
   <p><strong>🔗 Connect me on GitHub: <a href="https://github.com/LzhRoieee">LzhRoieee</a></strong></p>
   <p>
