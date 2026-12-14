@@ -15,7 +15,7 @@
 <tr>
 <td valign="top" width="50%">
 
-#### 💼 Work Experience
+#### 🌱 Internship Experience
 
 <p>
   <code>iFlytek</code> → <code>Baidu</code> → <code>TME</code>
